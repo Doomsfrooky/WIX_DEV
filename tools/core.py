@@ -112,7 +112,9 @@ NAME_EN = {   # English order is Given Family everywhere ('Yeonho Seo', client 2
            '양효경': 'Hyo Kyung Yang', '서영란': 'Young Ran Seo', '채성현': 'Seong Hyeon Chae', '김순정': 'Soon Jeong Kim', '고재욱': 'Jae Uk Ko',
            '손명석': 'Myeong Seok Son', '김다희': 'Da Hee Kim', '윤창희': 'Chang Hui Yun', '전진희': 'Jin Hui Jeon', '최소윤': 'So Yun Choi',
            '김철영': 'Cheol Young Kim', '홍기현': 'Ki Hyun Hong', '김강현': 'Gang Hyun Kim', '이상윤': 'Sang Yoon Lee', '신중환': 'Jung Hwan Shin',
-           '문진혁': 'Jin Hyuk Moon', '여인기': 'In Ki Yeo', '이재원': 'Jae Won Lee', '김성훈': 'Seong Hun Kim'}
+           '문진혁': 'Jin Hyuk Moon', '여인기': 'In Ki Yeo', '이재원': 'Jae Won Lee', '김성훈': 'Seong Hun Kim',
+           # alumni (HeAD Lab, Hearing Lab), 2026-12-17: the spelling of their own papers in data/publications.json
+           '이준헌': 'Junhun Lee', '김지원': 'Jiwon Kim', '이주형': 'Juhyung Lee', '류성화': 'Sunghwa You', '이지현': 'Jihyeon Lee'}
 ROLE_EN = {'교수': 'Professor', '연구소장': 'Director', '연구교수': 'Research Professor', '팀장': 'Team Leader', 'Post-doc': 'Postdoctoral Researcher',
            '박사과정': 'Ph.D. Student', '석사과정': 'M.S. Student', '학부연구원': 'Undergraduate Researcher', '연구원': 'Researcher',
            '연구간호사': 'Research Nurse', 'CTO': 'CTO', '개발': 'Development', 'AI개발': 'AI Development', '영업': 'Sales', 'QA': 'QA', 'RA': 'RA', 'BM': 'Brand Manager',

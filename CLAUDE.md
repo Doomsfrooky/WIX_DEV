@@ -52,6 +52,7 @@ embeds/                      1차 Wix 코드 사본(2026-11-11 전환 전까지 
 - 화면의 모든 문구는 `t(ko, en)` 쌍. `t(ko, en, 'p')` 처럼 태그 지정, `tt(pair)`, 언어 중립은 `t(text)`.
 - 언어는 `?lang=en|ko` 를 head 스크립트가 **첫 화면을 그리기 전에** 적용한다. Wix 페이지 코드의 `postMessage({lang})` 도 받는다. 영어 화면에서 한국어가 먼저 보였다 바뀌는 깜빡임이 없어야 한다.
 - 이미지 alt는 쌍(`data-alt-en`), aria-label은 `data-aria-en`.
+- 사람 이름의 영어 표기는 `core.NAME_EN` 한 곳에서, 순서는 **이름 성**(예: Yeonho Seo, 2026-12-17 의뢰인). 영어 문구 안에 이름을 쓸 때도 같은 순서다. 논문·발표의 저자 목록은 게시된 원문 그대로 둔다.
 - 페이지 사이 링크는 `link()`·`more()` 로 만들고 `kit.PATHS` 경로를 쓴다. 모두 `target="_top"`. Wix Multilingual은 2026-11-11 켜서 공개했다(영어 `/en/...`, 영어 요소 주소는 `?lang=en`). 영어 화면의 쪽 사이 링크는 `/en/<경로>` 로 간다(`core.EN_PREFIX`).
 - `build.py` 검사(실패하면 빌드 중단): 화면 문구의 em-dash(—) 금지, `data-l="en"` 에는 `lang="en"`(영어 층에 보이는 한국어는 `lang="ko"`), `<script src>` 는 `vendor/` 상대 경로만, robots meta 필수, vh·svh·dvh·innerHeight 금지.
 - 검색 노출: 본문 페이지 `<meta name="robots" content="noindex, indexifembedded">`(kit.ROBOTS), 시안·목록·도구는 `noindex`.

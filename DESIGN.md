@@ -760,3 +760,10 @@ Home의 컷을 조용하게: 흰 지면 위 프레임이 34% 축에서 오른쪽
 - 구성원 사진 교체: 김진수, 서연호(`tools/media.py people`, 저장소 사본). 칸 크기는 같아 높이 그대로.
 - 갤러리 2장 추가(61장): 제32차 이비인후과 종합학술대회 단체 사진, 2026 스승의 날 케이크. 단체 사진은 학회 묶음의 둘째에 뒀다: 맨 앞에 두면 Home·About 미리보기의 첫 사진이 바뀌어 Home이 4860까지 길어지는데(Wix 게시본 4793에서 잘림), 의뢰인이 Wix는 더 고치지 않기로 했기 때문이다. 케이크는 날짜순(5월, 워크샵과 판교 지점 사이)이고 미리보기에는 나오지 않는다(`teaser: false`).
 - 갤러리 높이: 3420 / 980 2680 / 모바일 2650. Wix 게시본(3484 / 2630)에서 데스크톱은 이제 모든 폭에서 맞고, 모바일은 내용 2,626px로 4px 여유.
+
+## 의뢰인 요청 (2026-12-17)
+
+- 홍상의 퇴사: 구성원에서 뺐다(`data/people.json`, `core.NAME_EN`, 사진 `site/media/people/hong-sangui.jpg` 삭제, 쓰지 않게 된 직무 '영업부장'). Audiso 13 → 12명(People, Home의 Audiso 카드 '12명'·'+6'). 사진 파일은 저장소의 지난 기록(git 히스토리)에는 남아 있다.
+- 영어 이름 순서: 한 사람은 '성, 이름'(Lee, Eun Soo), 한 사람은 '이름 성'(Young Joon Seo)으로 섞여 있던 것을 모두 **이름 성**으로 맞췄다(의뢰인: 'Yeonho Seo' 방식). 철자는 그대로 두고 순서만 바꿨으며, 소문자로 받은 이름 한 곳만 대문자로(Hyo kyung → Hyo Kyung Yang). 바뀐 21명: Eun Soo Lee, Dongwoo Lee, Hyo Kyung Yang, Young Ran Seo, Seong Hyeon Chae, Soon Jeong Kim, Jae Uk Ko, Myeong Seok Son, Da Hee Kim, Chang Hui Yun, Jin Hui Jeon, So Yun Choi, Cheol Young Kim, Ki Hyun Hong, Gang Hyun Kim, Sang Yoon Lee, Jung Hwan Shin, Jin Hyuk Moon, In Ki Yeo, Jae Won Lee, Seong Hun Kim. 갤러리 영어 설명 두 개도 같이(Dongwoo Lee, Eun Soo Lee). 바뀐 쪽: People, Home, Basic Lab(팀장 이름), Contact(담당자 이름), Gallery.
+- 영어 화면에 아직 한글로 남은 사람 이름: 졸업생 5명(HeAD Lab 이준헌·김지원·이주형, Hearing Lab 류성화·이지현)과 이들이 나오는 갤러리 영어 설명 2개. 철자를 받지 않아 그대로 뒀다. 논문·발표·특허 목록의 한글 저자·제목은 원문이라 그대로다.
+- 높이(`--fine 2`): People 3660 / 980 2630 / 모바일 4620. 나머지는 그대로. render.js가 People 1280에서 가끔 '숨은 내용 2'를 잡는데, 맨 위로 돌아가는 순간 아래 팀 이름이 아직 나타나는 중인 것이다(3초 안에 모두 보임, 6회 확인). 남는 숨김은 없다.

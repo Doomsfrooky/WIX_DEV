@@ -19,7 +19,7 @@
 | Home (/) | #html1, #mobileHtml1 | https://doomsfrooky.github.io/WIX_DEV/site/home.html | 4810 | 5360 | 청각재활연구소 홈: 연구소 소개, 연구 성과, 연구 분야, 연구실, 최근 소식 |
 | About (/about) | #html1, #mobileHtml1 | https://doomsfrooky.github.io/WIX_DEV/site/about.html | 3290 | 3970 | 연구소 소개: 소개 글, 연구소장 인사말, 조직, 데이터센터, 협력 기관 |
 | Research (/project) | #html1, #mobileHtml1 | https://doomsfrooky.github.io/WIX_DEV/site/research.html | 6200 | 9230 | 연구: 연구 분야와 논문, 학회 발표, 특허 목록 |
-| People (/people) | #html1, #mobileHtml1 | https://doomsfrooky.github.io/WIX_DEV/site/people.html | 3940 | 4870 | 구성원: 팀별 연구원 소개와 사진 |
+| People (/people) | #html1, #mobileHtml1 | https://doomsfrooky.github.io/WIX_DEV/site/people.html | 3660 | 4620 | 구성원: 팀별 연구원 소개와 사진 |
 | Basic Lab (/about-1) | #html1, #mobileHtml1 | https://doomsfrooky.github.io/WIX_DEV/site/basic-lab.html | 4120 | 5800 | Basic Lab(기초팀) 소개: 연구 주제, 팀장, 구성원, 논문 |
 | Hearing Lab (/hearing-lab) | #html1, #mobileHtml1 | https://doomsfrooky.github.io/WIX_DEV/site/hearing-lab.html | 5310 | 7130 | Hearing Lab(참조표준팀) 소개: 한국인 청각 참조표준데이터센터, 구성원, 논문 |
 | HeAD Lab (/head-lab) | #html1, #mobileHtml1 | https://doomsfrooky.github.io/WIX_DEV/site/head-lab.html | 5940 | 7760 | HeAD Lab(데이터팀) 소개: 청각 빅데이터센터, 구성원, 논문 |
